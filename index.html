@@ -1,10 +1,111 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>Elena AWS Project</title>
-  </head>
-  <body>
-    <h1>Hello from AWS S3!</h1>
-    <p>My second AWS cloud project.</p>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elena Kovacs | IT & Cloud Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 2rem;
+    }
+    .card {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      max-width: 600px;
+      width: 100%;
+      padding: 2.5rem;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2rem;
+      color: #58a6ff;
+      margin-bottom: 0.5rem;
+    }
+    .role {
+      color: #8b949e;
+      font-size: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .badge {
+      display: inline-block;
+      background: #21262d;
+      border: 1px solid #30363d;
+      border-radius: 20px;
+      padding: 0.3rem 0.9rem;
+      font-size: 0.85rem;
+      color: #58a6ff;
+      margin: 0.25rem;
+    }
+    .section-title {
+      color: #8b949e;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin: 1.5rem 0 0.75rem;
+    }
+    .project {
+      background: #0d1117;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      padding: 1rem;
+      margin-bottom: 0.75rem;
+      text-align: left;
+    }
+    .project h3 { font-size: 0.95rem; color: #e6edf3; }
+    .project p { font-size: 0.82rem; color: #8b949e; margin-top: 0.3rem; }
+    a {
+      color: #58a6ff;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 2rem;
+      font-size: 0.8rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Elena Kovacs</h1>
+    <p class="role">IT Support Engineer · Cloud & Linux Learner · Based in Germany</p>
+
+    <p class="section-title">Skills</p>
+    <div>
+      <span class="badge">AWS EC2</span>
+      <span class="badge">AWS S3</span>
+      <span class="badge">Linux / Ubuntu</span>
+      <span class="badge">Nginx</span>
+      <span class="badge">SSH</span>
+      <span class="badge">Networking</span>
+      <span class="badge">IAM</span>
+      <span class="badge">Bash</span>
+    </div>
+
+    <p class="section-title">Projects</p>
+    <div class="project">
+      <h3>☁️ AWS EC2 + Nginx Deployment</h3>
+      <p>Deployed Ubuntu Linux server on EC2, configured SSH, installed Nginx, managed security groups and firewall rules.</p>
+    </div>
+    <div class="project">
+      <h3>📦 AWS S3 Static Website (this page)</h3>
+      <p>Configured S3 bucket with static website hosting and bucket policy for public read access. Hosted this portfolio page.</p>
+    </div>
+
+    <p class="section-title">Links</p>
+    <a href="https://github.com/Elena-207" target="_blank">GitHub</a> &nbsp;·&nbsp;
+    <a href="https://linkedin.com/in/elenakovacs" target="_blank">LinkedIn</a>
+
+    <p class="footer">Hosted on Amazon S3 · Built by Elena Kovacs</p>
+  </div>
+</body>
 </html>
